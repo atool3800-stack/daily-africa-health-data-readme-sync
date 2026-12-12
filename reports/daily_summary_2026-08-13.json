@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:14:03.671269+00:00",
+  "generated_at": "2026-12-12T19:00:35.054995+00:00",
   "max_date": "2026-08-13",
   "total_records": 8509,
   "new_records": 262,
@@ -48,9 +48,9 @@
   "completeness": 96.41,
   "default_branch": "main",
   "latest_commit": {
-    "sha": "34bede0",
-    "message": "daily(readme): update health data summary 2026-12-10",
-    "date": "2026-12-10T18:59:39Z",
+    "sha": "7695d57",
+    "message": "daily(readme): update health data summary 2026-12-11",
+    "date": "2026-12-11T20:14:03Z",
     "author": "health-data-sync-bot"
   }
 }
