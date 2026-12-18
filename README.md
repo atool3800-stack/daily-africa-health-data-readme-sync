@@ -8,7 +8,7 @@ Structured public-health records for **South Africa** and **Egypt** collected fr
 
 ## 📊 每日数据摘要 / Daily Data Summary
 
-*Generated at **2026-12-17 10:38 UTC** from 72 data file(s).*
+*Generated at **2026-12-18 10:07 UTC** from 72 data file(s).*
 
 | Metric | Value |
 | --- | --- |
@@ -19,7 +19,7 @@ Structured public-health records for **South Africa** and **Egypt** collected fr
 | **Latest data update** | 2026-08-13 |
 | **Data completeness** | 96.4% |
 | **Default branch** | `main` |
-| **Latest commit** | [`d544cae`](https://github.com/atool3800-stack/daily-africa-health-data-readme-sync/commit/d544cae) `daily(readme): update health data summary 2026-12-16` (2026-12-16T14:56:43Z) |
+| **Latest commit** | [`773bb16`](https://github.com/atool3800-stack/daily-africa-health-data-readme-sync/commit/773bb16) `daily(readme): update health data summary 2026-12-17` (2026-12-17T10:38:20Z) |
 
 ---
 
@@ -165,7 +165,7 @@ If you use this repository in academic work, please cite it as:
   author       = {Health Data Engineering Team},
   year         = {2026},
   howpublished = {GitHub Repository},
-  note         = {Latest data update: 2026-08-13, retrieved 2026-12-17},
+  note         = {Latest data update: 2026-08-13, retrieved 2026-12-18},
   url          = {https://github.com/atool3800-stack/daily-africa-health-data-readme-sync}
 }
 ```
