@@ -8,7 +8,7 @@ Structured public-health records for **South Africa** and **Egypt** collected fr
 
 ## 📊 每日数据摘要 / Daily Data Summary
 
-*Generated at **2026-12-30 11:22 UTC** from 72 data file(s).*
+*Generated at **2026-12-31 11:41 UTC** from 72 data file(s).*
 
 | Metric | Value |
 | --- | --- |
@@ -19,7 +19,7 @@ Structured public-health records for **South Africa** and **Egypt** collected fr
 | **Latest data update** | 2026-08-13 |
 | **Data completeness** | 96.4% |
 | **Default branch** | `main` |
-| **Latest commit** | [`bdaf0d6`](https://github.com/atool3800-stack/daily-africa-health-data-readme-sync/commit/bdaf0d6) `daily(readme): update health data summary 2026-12-29` (2026-12-29T11:46:20Z) |
+| **Latest commit** | [`25d7c8a`](https://github.com/atool3800-stack/daily-africa-health-data-readme-sync/commit/25d7c8a) `daily(readme): update health data summary 2026-12-30` (2026-12-30T11:22:36Z) |
 
 ---
 
@@ -54,8 +54,8 @@ Structured public-health records for **South Africa** and **Egypt** collected fr
 | HIV/AIDS | 456 | 5.4% |
 | Schistosomiasis | 452 | 5.3% |
 | Dengue Fever | 421 | 4.9% |
-| Mental Health | 418 | 4.9% |
 | Kidney Disease | 418 | 4.9% |
+| Mental Health | 418 | 4.9% |
 | Malaria | 412 | 4.8% |
 
 ---
@@ -165,7 +165,7 @@ If you use this repository in academic work, please cite it as:
   author       = {Health Data Engineering Team},
   year         = {2026},
   howpublished = {GitHub Repository},
-  note         = {Latest data update: 2026-08-13, retrieved 2026-12-30},
+  note         = {Latest data update: 2026-08-13, retrieved 2026-12-31},
   url          = {https://github.com/atool3800-stack/daily-africa-health-data-readme-sync}
 }
 ```

@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-30T11:22:36.357127+00:00",
+  "generated_at": "2026-12-31T11:41:19.583198+00:00",
   "max_date": "2026-08-13",
   "total_records": 8509,
   "new_records": 262,
   "records_by_region": {
-    "South Africa": 4248,
-    "Egypt": 4261
+    "Egypt": 4261,
+    "South Africa": 4248
   },
   "records_by_disease": {
-    "Maternal Health": 874,
-    "Cholera": 875,
-    "HIV/AIDS": 456,
-    "Mental Health": 418,
-    "Diabetes Mellitus": 805,
-    "COVID-19": 788,
-    "Childhood Immunization": 469,
-    "Tuberculosis": 827,
-    "Hypertension": 809,
-    "Malaria": 412,
     "Kidney Disease": 418,
+    "COVID-19": 788,
     "Schistosomiasis": 452,
     "Hepatitis C": 485,
-    "Dengue Fever": 421
+    "Hypertension": 809,
+    "Cholera": 875,
+    "Dengue Fever": 421,
+    "Tuberculosis": 827,
+    "Diabetes Mellitus": 805,
+    "Maternal Health": 874,
+    "HIV/AIDS": 456,
+    "Mental Health": 418,
+    "Childhood Immunization": 469,
+    "Malaria": 412
   },
   "records_by_source": {
     "clinical_trial": 2589,
@@ -48,9 +48,9 @@
   "completeness": 96.41,
   "default_branch": "main",
   "latest_commit": {
-    "sha": "bdaf0d6",
-    "message": "daily(readme): update health data summary 2026-12-29",
-    "date": "2026-12-29T11:46:20Z",
+    "sha": "25d7c8a",
+    "message": "daily(readme): update health data summary 2026-12-30",
+    "date": "2026-12-30T11:22:36Z",
     "author": "health-data-sync-bot"
   }
 }
